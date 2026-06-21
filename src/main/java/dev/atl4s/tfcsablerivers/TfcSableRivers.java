@@ -1,4 +1,4 @@
-package dev.n3m0.tfcsablerivers;
+package dev.atl4s.tfcsablerivers;
 
 import dev.ryanhcode.sable.platform.SableEventPlatform;
 import net.neoforged.fml.common.Mod;

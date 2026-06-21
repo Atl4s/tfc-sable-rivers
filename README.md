@@ -21,5 +21,5 @@ MIT
 
 ## Links
 
-- Source: https://github.com/n3m0/tfc-sable-rivers
-- Issues: https://github.com/n3m0/tfc-sable-rivers/issues
+- Source: https://github.com/Atl4s/tfc-sable-rivers
+- Issues: https://github.com/Atl4s/tfc-sable-rivers/issues

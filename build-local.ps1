@@ -69,7 +69,7 @@ $Manifest = Join-Path $Project "build\MANIFEST.MF"
     "Manifest-Version: 1.0",
     "Implementation-Title: TFC Sable Rivers",
     "Implementation-Version: $Version",
-    "Implementation-Vendor: n3m0",
+    "Implementation-Vendor: Atl4s",
     ""
 ) | Set-Content -Encoding ASCII -LiteralPath $Manifest
 & (Join-Path $Java "jar.exe") --create --file $JarPath --manifest $Manifest -C $Classes .

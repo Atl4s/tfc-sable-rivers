@@ -12,8 +12,8 @@ Upload uild/libs/tfc-sable-rivers-0.1.0.jar.
 - Loader: NeoForge
 - License: MIT
 - Dependencies: NeoForge, Minecraft 1.21.1, Sable 2.0.3+, TerraFirmaCraft 4.1.3+
-- Source: https://github.com/n3m0/tfc-sable-rivers
-- Issues: https://github.com/n3m0/tfc-sable-rivers/issues
+- Source: https://github.com/Atl4s/tfc-sable-rivers
+- Issues: https://github.com/Atl4s/tfc-sable-rivers/issues
 
 ## Build
 
